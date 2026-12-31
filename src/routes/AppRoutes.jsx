@@ -8,6 +8,7 @@ import { FacilitiesPage } from '../pages/FacilitiesPage';
 import { GalleryPage } from '../pages/GalleryPage';
 import { HomePage } from '../pages/HomePage';
 import { ContactUsPage } from '../pages/ContactUsPage';
+import { NotFoundPage } from '../pages/NotFoundPage';
 import { PoliciesPage } from '../pages/PoliciesPage';
 import { ReviewsPage } from '../pages/ReviewsPage';
 import { RoomDetailPage } from '../pages/RoomDetailPage';
@@ -29,7 +30,7 @@ export function AppRoutes() {
         <Route path="/blog" element={<BlogPage />} />
         <Route path="/blog/:slug" element={<BlogPostPage />} />
         <Route path="/policies" element={<PoliciesPage />} />
-        <Route path="*" element={<HomePage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </Layout>
   );
